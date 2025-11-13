@@ -1,0 +1,106 @@
+
+body {
+    background-color: lightgray;
+    display:grid;
+    padding:35px;
+    grid-template-columns: 1fr 50% 1fr;
+    grid-template-areas:
+    "header header header"
+    "cp main aside"
+    "dp main aside"
+    "cp1 main aside"
+    "ddp main aside"
+    "footer footer footer";
+}
+
+header {
+    Background-color: rgb(50, 45, 45);
+    color:aliceblue;
+    padding: 20px;
+    margin:20px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items:center;
+    grid-area:header;
+}
+
+nav ul {
+    list-style-type: none;
+    color:aliceblue;
+    display:flex;
+    
+    flex-flow:row;
+    justify-content: flex-end;
+}
+
+nav li {
+    color:aliceblue;
+    display:flex;
+    padding:5px;
+    
+    
+}
+
+main {
+    color:azure;
+    background-color:maroon;
+    border-radius: 8px;
+    padding: 20px;
+    margin: 20px;
+    grid-area:main;
+}
+
+container {
+    border-right:solid black 3px;
+}
+
+div {
+   color: black;
+   background-color:rgb(240, 255, 255);
+   border-radius: 8px;
+   padding: 20px;
+   margin: 20px;
+   grid-area:cp;
+}
+
+.cp {
+    grid-area:cp;
+}
+
+.dp {
+    grid-area:dp;
+}
+
+.cp1 {
+    grid-area:cp1;
+}
+
+.ddp {
+    grid-area:ddp;
+}
+
+aside {
+    color:aliceblue;
+    background-color:mediumblue;
+    border-radius: 8px;
+    padding: 20px;
+    grid-area:aside;
+}
+
+footer {
+    background-color:rgb(50, 45, 45);
+    color:aliceblue;
+    border-radius: 8px;
+    padding: 20px;
+    margin: 20px;
+    display: flex;
+    align-items: center;
+    justify-content:center;
+    grid-area:footer;
+}
+
+p {
+    display:flex;
+    
+}
